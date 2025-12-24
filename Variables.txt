@@ -1,0 +1,16 @@
+Variables
+1.	1.Create a java application where we have one class which contains on local variable in main method display the value of local variable on console by using printing statement.
+2.	2.create a java application which contains one global static variable then display the value of static variable on console by using printing statement in the main method.
+3.	3.create a java application where we have a class which contains one non static variable and display the value of the variable
+4.	Create a java application where we have class which contains one static method named m1 having parameter string ntg then this method has to display the value parameter on the console and invoke this method under main method
+5.    create a java application where we have one class which contains one static method named m1 having no parameter returns int value then invoke this method under main method 
+6 create a java application where we have one class which contains one static method named m1 having boolean parameter returns long value then invoke this method under main method 
+7.create a java application where we have one class which contains non static method m1 having no parameters returns nothing then it has to display an user friendly message on the console when we invoke this method under method 
+8.create a java application where we have one class which contains one non static method m1 having parameters string returns nothing, a non static method m2 having no parameter returns float value then invoke both the methods under main method
+9.create a java application where we have one class which contains one non static method m1 having parameter byte returns string value then invoke this method under main method 
+10.create a java application where we have one class which contains one static method m1 having no parameter returns nothing, one non static method m2 having parameter double returns nothing then invoke both the methods under main method 
+11.create a java application where we have one class which contains one non static method m1 having no parameter returns nothing, one static method m2  
+having parameter long returns nothing, non static method m3 having no parameter returns short value then invoke all the methods under main method 
+12 create a java application where we have one class which contains one static method m1 having parameter Boolean returns int value, a non static method m2 having parameter float returns string value then invoke both the method under main method 
+13.create a java application where we have a class which contains one static method m1 having parameter int returns nothing a non static method m2 having parameter Boolean returns nothing then invoke both the methods under main method by providing dynamic inputs 
+14 create a java application where we have a class which contains one non static method m1 having parameter string returns long value then invoke this method under main method by providing dynamic inputs 
